@@ -2,7 +2,7 @@
 
 ## Fonctionnement
 
-![fonctionnement proxy](assets/fonctionnement proxy.png)
+![fonctionnementproxy](assets/fonctionnementproxy.png)
 
 Proxy c’est quoi ?
 
