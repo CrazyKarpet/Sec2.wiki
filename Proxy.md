@@ -29,7 +29,7 @@ Proxy dédié a un ou plusieurs :
 ### Reverse proxy
 
 - WAN → SRVS LAN
-- Permet d’exploser plusieurs serveurs avec 1 seule IP
+- Permet d’exposer plusieurs serveurs avec 1 seule IP
 - Redirection
   - URL
   - FQDN
