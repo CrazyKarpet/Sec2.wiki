@@ -24,7 +24,7 @@ Le firewall filtre la couche 4, le firewall applicatif direcement à la couche 7
 
 Une vrai DMZ resemblerai plus a ceci :
 
-![SECU2-Schéma2.drawio](assets/SECU2-Schéma2.drawio.png)
+![DMZ2](assets/DMZ2.png)
 
 Dans cet exemple, il n’y que 1 seul chemin pour arriver au LAN, entre cela il y a 2 routers de marque différentes, pour éviter les mêmes failles sur les routeurs.
 
