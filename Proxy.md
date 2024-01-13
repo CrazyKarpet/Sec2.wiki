@@ -2,13 +2,13 @@
 
 ## Fonctionnalités
 
-- cache
-- loggin → inspection profonde
-- filtrage
-  - url
-  - score
-- authentification
-- peut servir d'anti-virus
+- Cache
+- Loggin → inspection profonde
+- Filtrage
+  - Url
+  - Score
+- Authentification
+- Peut servir d'anti-virus
 
 ### Porxy transparent
 
@@ -21,25 +21,25 @@
 - WAN → SRVS LAN
 - Permet d’exploser plusieurs serveurs avec 1 seule IP
 - Redirection
-  - url
-  - fqdn
+  - URL
+  - FQDN
 - Antivirus
-- authentification
+- Authentification
 
 ### Obliger l'utilisation d'un proxy
 
-- règle firewall
-- gpo
-- proxy.pac - script
-- entrée dns ou dhcp, wpad dns ou dhcp, web proxy auto discovery protocole
-- fichiers admx
+- Règle firewall
+- GPO
+- Proxy.pac - script
+- Entrée dns ou dhcp, wpad dns ou dhcp, web proxy auto discovery protocole
+- Fichiers admx
 
 
 ### Inspection profonde 
 
-- Root CA → Gen certif
+- Root CA → Genère certif
 - Installer le Root CA sur machine cliente
-- Premier Tunel https entre Client et Proxy a l’aide du certificat certificat generé a la volée avec le fqdn du site web cible
+- Premier Tunnel https entre Client et Proxy a l’aide du certificat certificat generé a la volée avec le fqdn du site web cible
 - Deuxième tunel https entre le proxy et le serveur cible a l’aide du certificat du serveur cible
 - http passe dans le proxy donc on peut inspecter ce qui s’y passe
 - logger le http dans le proxy
@@ -92,3 +92,4 @@ curl -x http://192.168.5.15:8080/ -I -L http://duckduckgo.com/
 tail -f /var/log/squid/access.log
 ```
 
+![logssquid](assets/logssquid.png)
