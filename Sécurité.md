@@ -31,7 +31,7 @@ Sécurité
 
 ### schéma règles firewall
 
-![schéma_règles_firewall](assets/schéma_règles_firewall.png)
+![schéma_règles_firewall](./assets/schéma_règles_firewall.png)
 
 ### tableau des règles firewall
 
