@@ -7,3 +7,7 @@ Sécurité
 - Disponibilité
 - Authentification / Traçabilité
 - Non répudiation
+
+
+
+![Netfilter-packet-flow](assets/Netfilter-packet-flow.jpg)
