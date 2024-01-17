@@ -4,7 +4,7 @@
 
 ## Objectif du SSO
 
-L’objectif du SSO, est de centraliser l’authentification afin de permettre à l’utilisateur d’accéder à toutes les ressources (machines, systèmes, réseau) auxquels il est autorisé d’accéder, en s’étant identifié une seulle fois sur le réseau, L’objectif du SSO est ainsi de propager l’information d’auth aux différents services réseau
+L’objectif du SSO, est de centraliser l’authentification afin de permettre à l’utilisateur d’accéder à toutes les ressources (machines, systèmes, réseau) auxquels il est autorisé d’accéder, en s’étant identifié une seule fois sur le réseau, L’objectif du SSO est ainsi de propager l’information d’auth aux différents services réseau
 
 Tout la difficulté est la partie de faire “confiance”, on utilisera des certificats pour ça
 
@@ -46,9 +46,9 @@ SAML
 
 OAuth - fait pour autre situation, donner accès a une ressource a qqn d’autre
 
-## Niveau de confiance entre le service et le SSO 
+## Niveau de confiance entre le service et le SSO
 
-Appairement à l’aide de certificat
+Appariement à l’aide de certificat
 
 ![image-20240113161336092](assets/image-20240113161336092.png)
 
